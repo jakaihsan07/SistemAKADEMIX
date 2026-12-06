@@ -1,0 +1,9 @@
+name: 'crypto-siakad-lite'
+services:
+  siakad-lite:
+    build: .
+    restart: on-failure
+    container_name: siakad-lite
+    read_only: true
+    ports:
+      - 8270:8270
